@@ -1,0 +1,30 @@
+@import 'tailwindcss';
+
+/* Tailwind v4 ignores node_modules by default. Scan tusky-design's compiled
+   components so their utility classes (indigo/yellow palette, etc.) are emitted. */
+@source '../node_modules/@juristr/tusky-design/dist';
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.2s ease-out;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
