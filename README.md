@@ -1,5 +1,7 @@
 # poly-ms-frontend
 
+> Part of the **poly-ms** microservices suite alongside `poly-ms-gateway`, `poly-ms-products`, `poly-ms-cart`, `poly-ms-auth`, and `poly-ms-orders`.
+
 The web-shop frontend for **PolyShop**, a 5-service Fastify microservices demo.
 
 Built with React 19, Vite 7, TypeScript, Tailwind CSS v4 (via the Vite plugin)
