@@ -1,5 +1,7 @@
 # poly-ms-frontend
 
+> **Polygraph session:** [impl-cancel-order](https://snapshot.app.trypolygraph.com/orgs/69d94d95f9de2b9cbf80f6c5/sessions/impl-cancel-order-568d33ca) — cross-repo coordination for the PolyShop services.
+
 The web-shop frontend for **PolyShop**, a 5-service Fastify microservices demo.
 
 Built with React 19, Vite 7, TypeScript, Tailwind CSS v4 (via the Vite plugin)
