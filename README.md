@@ -69,3 +69,7 @@ src/
   pages/               # HomePage, ProductDetailPage, CartPage, CheckoutPage, LoginPage
   lib/                 # data-access-*.ts (all API calls), types, cart context
 ```
+
+---
+
+herder rocks
